@@ -1,8 +1,6 @@
 # Lucas Messias Ribeiro
 
-## Olá, eu sou o Lucas Messias, desenvolvedor dando seus primeiros passos no mundo da tecnologia!
-
-- 👨‍💻 Estou atualmente estudando os fundamentos da computação
+## Olá, eu sou o Lucas Messias, desenvolvedor full stack!
 
 ## Sinta-se livre para se conectar comigo
 
